@@ -1,0 +1,227 @@
+{
+  "generated_at": "2026-05-24T21:56:51",
+  "summary": {
+    "keywords": [
+      "沈月",
+      "王鹤棣"
+    ],
+    "post_count": 4,
+    "sample_comment_count": 8,
+    "source_mode": "fixture",
+    "try_run": true,
+    "database_backend": "sqlite",
+    "date_range": {
+      "start": "2026-05-20",
+      "end": "2026-05-23"
+    }
+  },
+  "trends": [
+    {
+      "date": "2026-05-20",
+      "posts": 1,
+      "engagement": 1740,
+      "avg_sentiment_score": 0.0
+    },
+    {
+      "date": "2026-05-21",
+      "posts": 1,
+      "engagement": 1380,
+      "avg_sentiment_score": 0.0
+    },
+    {
+      "date": "2026-05-22",
+      "posts": 1,
+      "engagement": 2060,
+      "avg_sentiment_score": 0.0
+    },
+    {
+      "date": "2026-05-23",
+      "posts": 1,
+      "engagement": 1200,
+      "avg_sentiment_score": 0.0
+    }
+  ],
+  "sentiment_breakdown": [
+    {
+      "label": "positive",
+      "count": 6
+    },
+    {
+      "label": "neutral",
+      "count": 1
+    },
+    {
+      "label": "negative",
+      "count": 5
+    }
+  ],
+  "keyword_stats": [
+    {
+      "word": "沈月",
+      "count": 4
+    },
+    {
+      "word": "有点",
+      "count": 3
+    },
+    {
+      "word": "状态",
+      "count": 2
+    },
+    {
+      "word": "造型",
+      "count": 2
+    },
+    {
+      "word": "整体",
+      "count": 2
+    },
+    {
+      "word": "关于",
+      "count": 2
+    },
+    {
+      "word": "有人",
+      "count": 2
+    },
+    {
+      "word": "真诚",
+      "count": 2
+    },
+    {
+      "word": "认为",
+      "count": 2
+    },
+    {
+      "word": "表达",
+      "count": 2
+    },
+    {
+      "word": "现场图",
+      "count": 2
+    },
+    {
+      "word": "镜头",
+      "count": 2
+    }
+  ],
+  "top_posts": [
+    {
+      "id": "sy-003",
+      "keyword": "沈月",
+      "author": "追星日报",
+      "content": "沈月活动现场图曝光后，关于妆造和镜头表现的讨论再次上涨。",
+      "created_at": "2026-05-22T18:35:00",
+      "engagement": 2060,
+      "sentiment_label": "positive"
+    },
+    {
+      "id": "sy-001",
+      "keyword": "沈月",
+      "author": "娱评君",
+      "content": "沈月新剧路透冲上热搜，网友讨论她的状态和造型，整体口碑偏正向。",
+      "created_at": "2026-05-20T10:20:00",
+      "engagement": 1740,
+      "sentiment_label": "positive"
+    },
+    {
+      "id": "sy-002",
+      "keyword": "沈月",
+      "author": "娱闻速递",
+      "content": "关于沈月采访片段的讨论升温，有人觉得真诚，也有人认为表达略生硬。",
+      "created_at": "2026-05-21T14:00:00",
+      "engagement": 1380,
+      "sentiment_label": "negative"
+    },
+    {
+      "id": "sy-004",
+      "keyword": "沈月",
+      "author": "微博剧集站",
+      "content": "部分网友认为沈月这波热搜更偏宣传向，但也带动了角色讨论度。",
+      "created_at": "2026-05-23T09:40:00",
+      "engagement": 1200,
+      "sentiment_label": "negative"
+    }
+  ],
+  "sample_comments": [
+    {
+      "id": "sy-001-c1",
+      "post_id": "sy-001",
+      "author": "追剧小吴",
+      "content": "状态真不错，笑起来很有感染力。",
+      "created_at": "2026-05-20T10:30:00",
+      "sentiment_label": "positive"
+    },
+    {
+      "id": "sy-001-c2",
+      "post_id": "sy-001",
+      "author": "影视快评",
+      "content": "这次造型挺舒服，比预告里更自然。",
+      "created_at": "2026-05-20T10:42:00",
+      "sentiment_label": "positive"
+    },
+    {
+      "id": "sy-002-c1",
+      "post_id": "sy-002",
+      "author": "奶茶三分糖",
+      "content": "我觉得她挺真诚，不像刻意营业。",
+      "created_at": "2026-05-21T14:12:00",
+      "sentiment_label": "positive"
+    },
+    {
+      "id": "sy-002-c2",
+      "post_id": "sy-002",
+      "author": "搬运不站队",
+      "content": "表达有点卡顿，所以观感一般。",
+      "created_at": "2026-05-21T14:25:00",
+      "sentiment_label": "negative"
+    },
+    {
+      "id": "sy-003-c1",
+      "post_id": "sy-003",
+      "author": "猫猫头",
+      "content": "现场图比精修更能打，挺惊喜。",
+      "created_at": "2026-05-22T18:51:00",
+      "sentiment_label": "positive"
+    },
+    {
+      "id": "sy-003-c2",
+      "post_id": "sy-003",
+      "author": "不追但会看",
+      "content": "镜头有点吃角度，不过整体还不错。",
+      "created_at": "2026-05-22T19:06:00",
+      "sentiment_label": "neutral"
+    },
+    {
+      "id": "sy-004-c1",
+      "post_id": "sy-004",
+      "author": "认真看剧",
+      "content": "宣传感是有，但至少大家开始关注角色了。",
+      "created_at": "2026-05-23T09:52:00",
+      "sentiment_label": "negative"
+    },
+    {
+      "id": "sy-004-c2",
+      "post_id": "sy-004",
+      "author": "理性路人",
+      "content": "热搜安排得有点密，不过话题不算尴尬。",
+      "created_at": "2026-05-23T10:03:00",
+      "sentiment_label": "negative"
+    }
+  ],
+  "highlights": [
+    "最高互动内容来自“沈月”主题，作者 追星日报，总互动量 2060。",
+    "热度最高日期为 2026-05-22，当日累计互动量 2060。",
+    "高频讨论词以“沈月”为代表，说明讨论更聚焦内容表现和状态评价。"
+  ],
+  "risk_controls": [
+    "默认走 try-run / fixture 模式，避免直接高频访问微博公开页。",
+    "所有抓取参数都支持 max_posts、max_comments、sleep_min、sleep_max 限速控制。",
+    "远程抓取入口仅做保留；检测到访客验证页会立即中止，不做暴力重试。"
+  ],
+  "artifacts": {
+    "raw_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\raw\\try_run_posts.json",
+    "processed_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\processed\\processed_posts.json",
+    "dashboard_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\dashboard.json"
+  }
+}

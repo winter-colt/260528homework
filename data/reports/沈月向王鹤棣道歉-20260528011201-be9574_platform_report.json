@@ -1,0 +1,865 @@
+{
+  "platform": {
+    "name": "舆论分析平台",
+    "tagline": "面向小范围研究与课程演示的轻量舆论分析平台",
+    "version": "0.2.0",
+    "storage_backend": "mysql",
+    "storage_location": "mysql@localhost:3306/opinion_platform_local",
+    "default_profile_slug": "weibo-opinion-default",
+    "pages": [
+      {
+        "path": "/",
+        "title": "态势总览",
+        "description": "查看当前话题的热度、情绪结构、焦点内容和关键判断。"
+      },
+      {
+        "path": "/datasets",
+        "title": "洞察看板",
+        "description": "查看分析批次、内容样本、历史结果和当前数据边界。"
+      },
+      {
+        "path": "/run-center",
+        "title": "任务中心",
+        "description": "以普通用户视角发起新的舆情分析，并在需要时展开高级设置。"
+      },
+      {
+        "path": "/platform",
+        "title": "平台能力",
+        "description": "查看平台定位、运行基线、数据存储和采样边界。"
+      }
+    ]
+  },
+  "active_profile": {
+    "slug": "沈月向王鹤棣道歉",
+    "title": "#沈月向王鹤棣道歉#",
+    "description": "#沈月向王鹤棣道歉#",
+    "domain": "微博公开话题舆论分析",
+    "keywords": [
+      "#沈月向王鹤棣道歉#"
+    ],
+    "is_default": false
+  },
+  "summary": {
+    "keywords": [
+      "#沈月向王鹤棣道歉#"
+    ],
+    "post_count": 300,
+    "sample_comment_count": 1344,
+    "sampled_comment_post_count": 239,
+    "source_mode": "remote",
+    "total_engagement": 5605420,
+    "avg_engagement": 18685,
+    "database_backend": "mysql",
+    "database_location": "mysql@localhost:3306/opinion_platform_local",
+    "date_range": {
+      "start": "2026-05-23",
+      "end": "2026-05-28"
+    },
+    "run_id": "沈月向王鹤棣道歉-20260528011201-be9574",
+    "profile_slug": "沈月向王鹤棣道歉",
+    "profile_title": "#沈月向王鹤棣道歉#",
+    "generated_at": "2026-05-28T01:29:37",
+    "sentiment_method": "snownlp_primary_rule_fallback_v1",
+    "sentiment_engine": "snownlp"
+  },
+  "dashboard": {
+    "trends": [
+      {
+        "date": "2026-05-23",
+        "posts": 15,
+        "engagement": 4877444,
+        "avg_sentiment_score": -0.25
+      },
+      {
+        "date": "2026-05-24",
+        "posts": 2,
+        "engagement": 13314,
+        "avg_sentiment_score": 0.01
+      },
+      {
+        "date": "2026-05-27",
+        "posts": 271,
+        "engagement": 679627,
+        "avg_sentiment_score": 0.59
+      },
+      {
+        "date": "2026-05-28",
+        "posts": 12,
+        "engagement": 35035,
+        "avg_sentiment_score": 0.43
+      }
+    ],
+    "sentiment_breakdown": [
+      {
+        "label": "positive",
+        "count": 958,
+        "share": 0.5827
+      },
+      {
+        "label": "neutral",
+        "count": 259,
+        "share": 0.1575
+      },
+      {
+        "label": "negative",
+        "count": 427,
+        "share": 0.2597
+      }
+    ],
+    "keyword_stats": [
+      {
+        "word": "王鹤棣",
+        "count": 1358
+      },
+      {
+        "word": "沈月",
+        "count": 1067
+      },
+      {
+        "word": "舒服",
+        "count": 477
+      },
+      {
+        "word": "自己",
+        "count": 362
+      },
+      {
+        "word": "道歉",
+        "count": 307
+      },
+      {
+        "word": "粉丝",
+        "count": 257
+      },
+      {
+        "word": "没有",
+        "count": 241
+      },
+      {
+        "word": "不是",
+        "count": 191
+      },
+      {
+        "word": "回应",
+        "count": 190
+      },
+      {
+        "word": "飞起",
+        "count": 189
+      },
+      {
+        "word": "打得",
+        "count": 183
+      },
+      {
+        "word": "视频",
+        "count": 182
+      },
+      {
+        "word": "综艺",
+        "count": 180
+      },
+      {
+        "word": "情绪",
+        "count": 177
+      },
+      {
+        "word": "舆论",
+        "count": 176
+      },
+      {
+        "word": "玩笑",
+        "count": 174
+      },
+      {
+        "word": "收起",
+        "count": 165
+      },
+      {
+        "word": "微博",
+        "count": 165
+      },
+      {
+        "word": "差评",
+        "count": 159
+      },
+      {
+        "word": "风波",
+        "count": 156
+      },
+      {
+        "word": "只是",
+        "count": 155
+      },
+      {
+        "word": "表达",
+        "count": 142
+      },
+      {
+        "word": "朋友",
+        "count": 133
+      },
+      {
+        "word": "确实",
+        "count": 128
+      },
+      {
+        "word": "别人",
+        "count": 125
+      },
+      {
+        "word": "边界",
+        "count": 125
+      },
+      {
+        "word": "父亲",
+        "count": 119
+      },
+      {
+        "word": "节目",
+        "count": 118
+      },
+      {
+        "word": "我们",
+        "count": 116
+      },
+      {
+        "word": "客栈",
+        "count": 107
+      },
+      {
+        "word": "小群",
+        "count": 106
+      },
+      {
+        "word": "争议",
+        "count": 106
+      },
+      {
+        "word": "出来",
+        "count": 101
+      },
+      {
+        "word": "当时",
+        "count": 101
+      },
+      {
+        "word": "什么",
+        "count": 100
+      },
+      {
+        "word": "可以",
+        "count": 99
+      }
+    ],
+    "post_keyword_stats": [
+      {
+        "word": "王鹤棣",
+        "count": 1171
+      },
+      {
+        "word": "沈月",
+        "count": 853
+      },
+      {
+        "word": "舒服",
+        "count": 351
+      },
+      {
+        "word": "自己",
+        "count": 239
+      },
+      {
+        "word": "道歉",
+        "count": 221
+      },
+      {
+        "word": "飞起",
+        "count": 179
+      },
+      {
+        "word": "没有",
+        "count": 175
+      },
+      {
+        "word": "打得",
+        "count": 175
+      },
+      {
+        "word": "视频",
+        "count": 171
+      },
+      {
+        "word": "收起",
+        "count": 165
+      },
+      {
+        "word": "回应",
+        "count": 164
+      },
+      {
+        "word": "粉丝",
+        "count": 160
+      },
+      {
+        "word": "综艺",
+        "count": 160
+      },
+      {
+        "word": "舆论",
+        "count": 158
+      },
+      {
+        "word": "玩笑",
+        "count": 148
+      },
+      {
+        "word": "情绪",
+        "count": 147
+      },
+      {
+        "word": "微博",
+        "count": 136
+      },
+      {
+        "word": "只是",
+        "count": 135
+      },
+      {
+        "word": "差评",
+        "count": 130
+      },
+      {
+        "word": "风波",
+        "count": 129
+      },
+      {
+        "word": "不是",
+        "count": 128
+      },
+      {
+        "word": "表达",
+        "count": 110
+      },
+      {
+        "word": "确实",
+        "count": 107
+      },
+      {
+        "word": "父亲",
+        "count": 105
+      }
+    ],
+    "author_distribution": {
+      "total_authors": 287,
+      "max_posts_per_author": 3,
+      "buckets": [
+        {
+          "label": "1次",
+          "author_count": 275
+        },
+        {
+          "label": "2次",
+          "author_count": 11
+        },
+        {
+          "label": "3–5次",
+          "author_count": 1
+        },
+        {
+          "label": "6–10次",
+          "author_count": 0
+        },
+        {
+          "label": ">10次",
+          "author_count": 0
+        }
+      ]
+    },
+    "topic_breakdown": [
+      {
+        "keyword": "#沈月向王鹤棣道歉#",
+        "posts": 300,
+        "sample_comments": 1344,
+        "engagement": 5605420,
+        "avg_sentiment_score": 0.54
+      }
+    ],
+    "comment_insights": {
+      "total": 1344,
+      "sentiment_breakdown": [
+        {
+          "label": "positive",
+          "count": 719,
+          "share": 0.535
+        },
+        {
+          "label": "neutral",
+          "count": 252,
+          "share": 0.1875
+        },
+        {
+          "label": "negative",
+          "count": 373,
+          "share": 0.2775
+        }
+      ],
+      "keyword_stats": [
+        {
+          "word": "沈月",
+          "count": 214
+        },
+        {
+          "word": "王鹤棣",
+          "count": 187
+        },
+        {
+          "word": "舒服",
+          "count": 126
+        },
+        {
+          "word": "自己",
+          "count": 123
+        },
+        {
+          "word": "粉丝",
+          "count": 97
+        },
+        {
+          "word": "道歉",
+          "count": 86
+        },
+        {
+          "word": "语音",
+          "count": 79
+        },
+        {
+          "word": "别人",
+          "count": 67
+        },
+        {
+          "word": "没有",
+          "count": 66
+        },
+        {
+          "word": "不是",
+          "count": 63
+        },
+        {
+          "word": "我们",
+          "count": 56
+        },
+        {
+          "word": "这样",
+          "count": 51
+        },
+        {
+          "word": "什么",
+          "count": 45
+        },
+        {
+          "word": "怎么",
+          "count": 45
+        },
+        {
+          "word": "人家",
+          "count": 44
+        },
+        {
+          "word": "朋友",
+          "count": 43
+        },
+        {
+          "word": "他们",
+          "count": 42
+        },
+        {
+          "word": "出来",
+          "count": 40
+        },
+        {
+          "word": "可以",
+          "count": 40
+        },
+        {
+          "word": "你们",
+          "count": 38
+        },
+        {
+          "word": "这么",
+          "count": 36
+        },
+        {
+          "word": "现在",
+          "count": 36
+        },
+        {
+          "word": "善良",
+          "count": 34
+        },
+        {
+          "word": "这波",
+          "count": 33
+        }
+      ]
+    },
+    "engagement_breakdown": {
+      "likes": 5261123,
+      "reposts": 173239,
+      "comments": 171058,
+      "total": 5605420,
+      "like_share": 0.9386,
+      "repost_share": 0.0309,
+      "comment_share": 0.0305
+    },
+    "top_posts": [
+      {
+        "id": "5301667392389717",
+        "keyword": "#沈月向王鹤棣道歉#",
+        "author": "沈月",
+        "content": "对不起王鹤棣，我同时也要向所有波及到这件事的人道歉。 关于最后一期给主理人的奖项名称，当时是想到了我们在客栈的一个梗“你只是个王鹤棣”，沿用这个梗的本意是他终于可以放下主理人的身份轻松地做回自己了。更何况，王鹤棣三个字在我心里就是一个“十项全能奖”。因此忽略了主理人的感受，再次道歉，对不起。 我记得当时备采问过我一个问题，大概是说，你认为他什么时刻最像一个主理人，我回答的是“每一刻”，然后补充了答案的理由。我从来没有想要贬低任何一个合作伙伴的意思。 拉小群的事，我放一张图片解释吧。在颁奖词中提到的小群大家是开玩笑的，当时并没有小群，真正的小群是2.13日我拉的。用途只是为了主理人新电影包场。没有拉宸逍也跟宸逍提前打过招呼，不想让他花两份钱，但我们的包场还是以团体的名义。 很开心和所有伙伴走过这一段快乐的时光。衷心地祝节目收官快乐。 收起 d",
+        "created_at": "2026-05-23T09:24:00",
+        "likes": 1966144,
+        "reposts": 154903,
+        "public_comment_count": 109980,
+        "engagement": 2231027,
+        "sentiment_label": "positive"
+      },
+      {
+        "id": "5301674749202338",
+        "keyword": "#沈月向王鹤棣道歉#",
+        "author": "工夫真言沈月工作室",
+        "content": "谈及此次客栈之旅，要从一场“管家岗前培训”说起。从学习客栈理论知识，到客房整理实操训练，再到客人需求应对预案——你把每一项工作都拆解、预习、练习。没有敷衍，没有应付，只有实打实的用心与付出。 你笑着说，自己是客栈里唯二持证上岗的人，得把经营标准守住。这份“较真”，从节目录制开始就从未放下。你用属于自己的方式，给了所有人满满的安全感。脏活累活从不推诿，事事主动搭手，件件用心到位，当然还有许多在没有摄像机的角落，那些没被记录的付出和不为人知的坚持。 录制节目期间，无论是对主理人，还是对客栈的每位伙伴，你都充满尊重真诚相待，因此也收获了纯粹的友谊，在备采中一次又一次感叹大家都是很好的人，不吝啬夸赞每个人。生活中每每提到客栈，我们都能感受到你对客栈大家庭的爱，并且通过你的镜头和剪辑，感受到温暖与善意。 我们喜悦于你的成长——镜头内外，你是真实、鲜活、细腻的沈月。温柔自有力量，不要因为外界的片面解读而自我怀疑，做事待人无愧于心。你很好，你仅仅是沈月就很好。 最后，网络上针对艺人引发的恶意揣测均不是事实，我们尊重公众基于事实的善意讨论，但坚决维护沈月女士合法权益，对于恶意诋毁行为将保留诉讼权利。 收起 d",
+        "created_at": "2026-05-23T09:53:00",
+        "likes": 1966144,
+        "reposts": 11537,
+        "public_comment_count": 6795,
+        "engagement": 1984476,
+        "sentiment_label": "positive"
+      },
+      {
+        "id": "5302895260206772",
+        "keyword": "#沈月向王鹤棣道歉#",
+        "author": "封面新闻",
+        "content": "【 #王鹤棣父亲回应店铺遭多条差评# 】 #棣爸油炸店铺生意明显下滑# 近日，综艺《亲爱的客栈2026》收官颁奖词引发舆论风波，王鹤棣公开表示感到“不舒服”，沈月随后道歉。平台信息显示，王鹤棣家油炸店“棣爸油炸”近两日新增多条差评。5月26日，王鹤棣父亲接受 @封面新闻 记者 采访表示，店铺生意下降了40%，白天晚上都有影响。面对现在这种情况，我也不知道应该怎么办… O 网页链接  王鹤棣超话 L 封面新闻的微博视频 收起 d",
+        "created_at": "2026-05-27T14:45:00",
+        "likes": 361392,
+        "reposts": 1075,
+        "public_comment_count": 11968,
+        "engagement": 374435,
+        "sentiment_label": "positive"
+      },
+      {
+        "id": "5301669341431369",
+        "keyword": "#沈月向王鹤棣道歉#",
+        "author": "新浪娱乐",
+        "content": "#沈月向王鹤棣道歉# #沈月解释拉小群# 23日， @沈月 发文就《亲爱的客栈》颁奖环节让 @王鹤棣_Dylan 不舒服，向他道歉，解释拉小群用途只是为了主理人新电影包场，并表示“你只是个王鹤棣”的本意是他终于可以放下主理人的身份轻松地做回自己了。“我从来没有想要贬低任何一个合作伙伴的意思。” ​",
+        "created_at": "2026-05-23T09:32:00",
+        "likes": 329912,
+        "reposts": 1935,
+        "public_comment_count": 8588,
+        "engagement": 340435,
+        "sentiment_label": "negative"
+      },
+      {
+        "id": "5301863219989623",
+        "keyword": "#沈月向王鹤棣道歉#",
+        "author": "娱乐课代表",
+        "content": "#感觉沈月快哭了# #沈月向王鹤棣道歉后露面# 沈月向王鹤棣道歉后露面，眼神感觉快要哭了，粉丝一直鼓励她，她不停收信回着谢谢。（视频cr水印） L 娱乐课代表的微博视频 ​",
+        "created_at": "2026-05-23T22:22:00",
+        "likes": 144098,
+        "reposts": 673,
+        "public_comment_count": 2634,
+        "engagement": 147405,
+        "sentiment_label": "positive"
+      }
+    ],
+    "sample_comments": [
+      {
+        "id": "5303203348349023",
+        "post_id": "5303203302476385",
+        "author": "丝绒兔桃_",
+        "content": "#沈月曾自曝和王鹤棣打得飞起# 沈月与王鹤棣的“打得飞起”互动源于两人早年合作时的好友打闹模式，但近期因综艺冲突被翻出并引发争议，演变为一场关于“边界感”的舆论风波。",
+        "created_at": "2026-05-27T15:07:49",
+        "sentiment_label": "positive"
+      },
+      {
+        "id": "5303169137774924",
+        "post_id": "5303168812452803",
+        "author": "兎番",
+        "content": "你知道他们认识八年了吗",
+        "created_at": "2026-05-27T12:51:53",
+        "sentiment_label": "neutral"
+      },
+      {
+        "id": "5303354991575623",
+        "post_id": "5303354897203511",
+        "author": "临月缠_",
+        "content": "我靠",
+        "created_at": "2026-05-28T01:10:24",
+        "sentiment_label": "neutral"
+      },
+      {
+        "id": "5302760678621543",
+        "post_id": "5302760222231250",
+        "author": "吃瓜罗伯特",
+        "content": "两位演员的真诚和勇气让人佩服，希望风波能早日平息，回归作品本身的魅力。 [语音评论8\"]",
+        "created_at": "2026-05-26T09:48:49",
+        "sentiment_label": "positive"
+      },
+      {
+        "id": "5303103952786701",
+        "post_id": "5303103499798480",
+        "author": "吃瓜罗伯特",
+        "content": "棣爸油炸，味道还是那个味，就是最近火得有点莫名其妙~",
+        "created_at": "2026-05-27T08:32:52",
+        "sentiment_label": "negative"
+      },
+      {
+        "id": "5303355829650584",
+        "post_id": "5303206080415771",
+        "author": "Rosaceae_lily",
+        "content": "倒油梗了解一下",
+        "created_at": "2026-05-28T01:13:44",
+        "sentiment_label": "neutral"
+      },
+      {
+        "id": "5303188781796671",
+        "post_id": "5303179333864678",
+        "author": "天天都是晴天-",
+        "content": "棣爸說的好",
+        "created_at": "2026-05-27T14:09:57",
+        "sentiment_label": "positive"
+      },
+      {
+        "id": "5303123272794822",
+        "post_id": "5303005465281379",
+        "author": "Hi_小七七",
+        "content": "好像没一个是舒服的",
+        "created_at": "2026-05-27T09:49:38",
+        "sentiment_label": "neutral"
+      }
+    ],
+    "insight_cards": [
+      {
+        "title": "热度状态",
+        "value": "高热度",
+        "detail": "共纳入 300 条帖子，平均互动量 18685。",
+        "tone": "accent"
+      },
+      {
+        "title": "舆论风向",
+        "value": "支持声量偏多",
+        "detail": "958 条表达集中在当前主导情绪。",
+        "tone": "positive"
+      },
+      {
+        "title": "扩散程度",
+        "value": "原地围观",
+        "detail": "转发信号 173239，当前更偏评论围观而非大规模扩散。",
+        "tone": "neutral"
+      },
+      {
+        "title": "风险判断",
+        "value": "存在分歧",
+        "detail": "讨论中已有明显质疑声，建议继续观察后续回应和二次传播。 当前高频焦点词为“王鹤棣”。",
+        "tone": "accent"
+      }
+    ],
+    "user_takeaways": [
+      {
+        "title": "大家最在意什么",
+        "detail": "目前最能带动讨论的是“#沈月向王鹤棣道歉#”相关内容，高频词集中在“王鹤棣”，说明讨论焦点已经比较集中。"
+      },
+      {
+        "title": "整体态度如何",
+        "detail": "从当前样本看，支持和认可的声音更多，暂时还没有出现单边压倒性的结论。"
+      },
+      {
+        "title": "是否还要继续关注",
+        "detail": "当前最强讨论点来自作者 沈月 的高互动内容。当前更适合持续跟踪热度变化。"
+      }
+    ],
+    "highlights": [
+      "最高互动内容来自“#沈月向王鹤棣道歉#”主题，作者 沈月，总互动量 2231027。",
+      "热度最高日期为 2026-05-23，当日累计互动量 4877444。",
+      "高频讨论词以“王鹤棣”为代表，说明讨论更聚焦内容表现和状态评价。"
+    ]
+  },
+  "datasets": {
+    "topic_breakdown": [
+      {
+        "keyword": "#沈月向王鹤棣道歉#",
+        "posts": 300,
+        "sample_comments": 1344,
+        "engagement": 5605420,
+        "avg_sentiment_score": 0.54
+      }
+    ],
+    "recent_runs": [
+      {
+        "id": "沈月向王鹤棣道歉-20260528011201-be9574",
+        "profile_slug": "沈月向王鹤棣道歉",
+        "profile_title": "#沈月向王鹤棣道歉#",
+        "created_at": "2026-05-28T01:29:37",
+        "keywords": [
+          "#沈月向王鹤棣道歉#"
+        ],
+        "source_mode": "remote",
+        "post_count": 300,
+        "sample_comment_count": 1344,
+        "database_backend": "mysql",
+        "raw_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\raw\\沈月向王鹤棣道歉-20260528011201-be9574_posts.json",
+        "processed_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\processed\\沈月向王鹤棣道歉-20260528011201-be9574_processed_posts.json",
+        "report_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\沈月向王鹤棣道歉-20260528011201-be9574_platform_report.json"
+      },
+      {
+        "id": "weibo-opinion-default-20260528010613-8ffb79",
+        "profile_slug": "weibo-opinion-default",
+        "profile_title": "微博热点话题默认配置",
+        "created_at": "2026-05-28T01:06:13",
+        "keywords": [
+          "#沈月向王鹤棣道歉#"
+        ],
+        "source_mode": "remote",
+        "post_count": 2,
+        "sample_comment_count": 4,
+        "database_backend": "mysql",
+        "raw_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\raw\\weibo-opinion-default-20260528010613-8ffb79_posts.json",
+        "processed_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\processed\\weibo-opinion-default-20260528010613-8ffb79_processed_posts.json",
+        "report_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\weibo-opinion-default-20260528010613-8ffb79_platform_report.json"
+      },
+      {
+        "id": "delete-history-a-20260528010611-3f3519",
+        "profile_slug": "delete-history-a",
+        "profile_title": "删除历史 A",
+        "created_at": "2026-05-28T01:06:11",
+        "keywords": [
+          "沈月"
+        ],
+        "source_mode": "remote",
+        "post_count": 2,
+        "sample_comment_count": 0,
+        "database_backend": "mysql",
+        "raw_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\raw\\delete-history-a-20260528010611-3f3519_posts.json",
+        "processed_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\processed\\delete-history-a-20260528010611-3f3519_processed_posts.json",
+        "report_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\delete-history-a-20260528010611-3f3519_platform_report.json"
+      },
+      {
+        "id": "filter-check-20260528010611-67ad68",
+        "profile_slug": "filter-check",
+        "profile_title": "过滤测试",
+        "created_at": "2026-05-28T01:06:11",
+        "keywords": [
+          "沈月"
+        ],
+        "source_mode": "remote",
+        "post_count": 0,
+        "sample_comment_count": 0,
+        "database_backend": "mysql",
+        "raw_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\raw\\filter-check-20260528010611-67ad68_posts.json",
+        "processed_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\processed\\filter-check-20260528010611-67ad68_processed_posts.json",
+        "report_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\filter-check-20260528010611-67ad68_platform_report.json"
+      },
+      {
+        "id": "weibo-opinion-default-20260528010610-9ef03c",
+        "profile_slug": "weibo-opinion-default",
+        "profile_title": "微博热点话题默认配置",
+        "created_at": "2026-05-28T01:06:10",
+        "keywords": [
+          "#沈月向王鹤棣道歉#"
+        ],
+        "source_mode": "remote",
+        "post_count": 2,
+        "sample_comment_count": 4,
+        "database_backend": "mysql",
+        "raw_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\raw\\weibo-opinion-default-20260528010610-9ef03c_posts.json",
+        "processed_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\processed\\weibo-opinion-default-20260528010610-9ef03c_processed_posts.json",
+        "report_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\weibo-opinion-default-20260528010610-9ef03c_platform_report.json"
+      },
+      {
+        "id": "weibo-opinion-default-20260528005043-fa0eed",
+        "profile_slug": "weibo-opinion-default",
+        "profile_title": "微博热点话题默认配置",
+        "created_at": "2026-05-28T00:50:43",
+        "keywords": [
+          "#沈月向王鹤棣道歉#"
+        ],
+        "source_mode": "remote",
+        "post_count": 2,
+        "sample_comment_count": 4,
+        "database_backend": "mysql",
+        "raw_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\raw\\weibo-opinion-default-20260528005043-fa0eed_posts.json",
+        "processed_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\processed\\weibo-opinion-default-20260528005043-fa0eed_processed_posts.json",
+        "report_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\weibo-opinion-default-20260528005043-fa0eed_platform_report.json"
+      },
+      {
+        "id": "delete-history-a-20260528005042-423463",
+        "profile_slug": "delete-history-a",
+        "profile_title": "删除历史 A",
+        "created_at": "2026-05-28T00:50:42",
+        "keywords": [
+          "沈月"
+        ],
+        "source_mode": "remote",
+        "post_count": 2,
+        "sample_comment_count": 0,
+        "database_backend": "mysql",
+        "raw_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\raw\\delete-history-a-20260528005042-423463_posts.json",
+        "processed_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\processed\\delete-history-a-20260528005042-423463_processed_posts.json",
+        "report_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\delete-history-a-20260528005042-423463_platform_report.json"
+      },
+      {
+        "id": "filter-check-20260528005042-e2ff62",
+        "profile_slug": "filter-check",
+        "profile_title": "过滤测试",
+        "created_at": "2026-05-28T00:50:42",
+        "keywords": [
+          "沈月"
+        ],
+        "source_mode": "remote",
+        "post_count": 0,
+        "sample_comment_count": 0,
+        "database_backend": "mysql",
+        "raw_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\raw\\filter-check-20260528005042-e2ff62_posts.json",
+        "processed_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\processed\\filter-check-20260528005042-e2ff62_processed_posts.json",
+        "report_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\filter-check-20260528005042-e2ff62_platform_report.json"
+      }
+    ],
+    "artifacts": {
+      "raw_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\raw\\沈月向王鹤棣道歉-20260528011201-be9574_posts.json",
+      "processed_posts_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\processed\\沈月向王鹤棣道歉-20260528011201-be9574_processed_posts.json",
+      "report_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\沈月向王鹤棣道歉-20260528011201-be9574_platform_report.json",
+      "latest_report_path": "C:\\Users\\colt\\Desktop\\25刘美岩\\data\\reports\\platform_report.json"
+    }
+  },
+  "operations": {
+    "default_request": {
+      "profile_slug": "沈月向王鹤棣道歉",
+      "profile_title": "#沈月向王鹤棣道歉#",
+      "description": "#沈月向王鹤棣道歉#",
+      "keywords": [
+        "#沈月向王鹤棣道歉#"
+      ],
+      "source": "remote",
+      "max_posts": 300,
+      "max_comments": 10,
+      "sleep_min": 2.0,
+      "sleep_max": 4.0,
+      "date_start": null,
+      "date_end": null
+    },
+    "risk_controls": [
+      "抓取始终采用单线程顺序请求，不启用多线程或并发采集。",
+      "每次请求都保留随机休眠；遇到 429 / 5xx 仅做有限重试和额外冷却，不会连续猛冲。",
+      "本次按帖子上限 300 执行，最终获得 300 条帖子样本。",
+      "评论采样已覆盖 239 条帖子，每条最多 10 条；本次实际采到 1344 条评论。",
+      "远程抓取仅采样微博公开搜索页与热评接口；认证失效会立即中止，不做暴力重试。"
+    ],
+    "platform_notes": [
+      "当前是泛用舆论分析平台，不再内置任何打包样本数据。",
+      "#沈月向王鹤棣道歉# 仅作为默认关键词配置，不代表平台唯一业务主题。",
+      "运行结果保存在 MySQL 与 data 目录报告文件中，便于历史回看与后续打包导出。"
+    ]
+  }
+}
