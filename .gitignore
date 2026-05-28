@@ -1,0 +1,136 @@
+# ======================
+# 1. 系统与编辑器文件（通用）
+# ======================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+Desktop.ini
+ehthumbs.db
+
+# VSCode本地配置（忽略个人设置，不影响项目）
+.vscode/
+
+# ======================
+# 2. Python 后端相关（必须忽略）
+# ======================
+# 虚拟环境（每个人本地环境不同，绝对不能提交）
+.venv/
+venv/
+env/
+
+# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# 日志文件
+*.log
+logs/
+
+# ======================
+# 3. 前端 app 相关（和app/.gitignore互补，双重保险）
+# ======================
+# 前端依赖与构建产物
+app/node_modules/
+app/dist/
+app/dist-ssr/
+
+# 前端本地环境变量文件
+app/.env.local
+app/.env.*.local
+
+# ======================
+# 4. 缓存与临时文件
+# ======================
+# 1. 项目级通用规则
+# ======================
+# 系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VSCode配置
+.vscode/
+
+# npm缓存
+.npm-cache/
+
+# 日志文件
+*.log
+logs/
+
+# 临时/备份文件
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# 环境变量文件（避免把本机配置/密钥提交）
+.env
+.env.*
+
+# ======================
+# 2. Python后端相关
+# ======================
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# PEP 582 / pyenv
+__pypackages__/
+.python-version
+
+# Python缓存
+__pycache__/
+*.pyc
+
+# 测试/类型检查/质量工具缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# 构建产物
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 本地数据库/导出文件（例如 scripts/back.db）
+*.db
+*.sqlite
+*.sqlite3
+
+# 数据文件（运行生成，无需提交）
+data/raw/
+data/processed/
+data/reports/**/*.json
+
+# 认证/凭据（包含 Cookie/token 等敏感信息）
+data/auth/*.json
+!data/auth/*.example.json
+
+# ======================
+# 3. 前端app相关（和app/.gitignore互补）
+# ======================
+# 前端依赖和构建产物
+app/node_modules/
+app/dist/
+app/dist-ssr/
+app/.vite/
+app/coverage/
+app/.eslintcache
+app/.cache/
+*.local
