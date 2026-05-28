@@ -1,7 +1,7 @@
 {
-  "cookie_string": "",
-  "last_saved_at": null,
-  "last_verified_at": null,
-  "last_verify_success": null,
-  "last_verify_message": "已清空本地微博认证信息。"
+  "cookie_string": "SCF=ArSm1JK26LxpIHZ2bZn6Xe-yfnAkxAXLNv1bzgRm6pP-_gqyISrlKm9ZEauh-H5XGj1x4IkXosNdwqZ5QCzUYqQ.; SUB=_2A25HF1M_DeRhGeBL7FUQ-S_LzjuIHXVkber3rDV8PUNbmtAYLWbwkW9NRswtGZ5FAhOYGc8BtjrX91-C2EQ6uj8u; SUBP=0033WrSXqPxfM725Ws9jqgMF55529P9D9W5VC3Ob4KSjK.3gIF3OPA4-5NHD95QcSKMNeK.pS0-NWs4DqcjBUcLVUsHEi-eEi-zNqcvjU5tt; ALF=02_1782231151; SINAGLOBAL=7291993046728.63.1779644897267; _s_tentry=weibo.com; Apache=6979620108837.6045.1779902961503; ULV=1779902961505:3:2:2:6979620108837.6045.1779902961503:1779644897272; PC_TOKEN=c9e1e2461c",
+  "last_saved_at": "2026-05-28T21:48:06",
+  "last_verified_at": "2026-05-28T21:48:07",
+  "last_verify_success": true,
+  "last_verify_message": "人工认证 Cookie 校验通过，可以尝试 remote 抓取。"
 }
